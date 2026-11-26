@@ -1,0 +1,3 @@
+[submodule "lib/scservo_linux"]
+	path = lib/scservo_linux
+	url = https://github.com/adityakamath/SCServo_Linux.git
